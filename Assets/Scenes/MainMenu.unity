@@ -687,6 +687,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: App
       objectReference: {fileID: 0}
+    - target: {fileID: 6658407128814196165, guid: 9e9c8dff9c3914249aef0cc408acebd3, type: 3}
+      propertyPath: _lastModifieData
+      value: 06.12.2026 22:19:57
+      objectReference: {fileID: 0}
     - target: {fileID: 7618345801822850509, guid: 9e9c8dff9c3914249aef0cc408acebd3, type: 3}
       propertyPath: _backButton
       value: 
